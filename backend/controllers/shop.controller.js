@@ -1,5 +1,5 @@
-import Shop from "../models/shop.model";
-import uploadOnCloudinary from "../utils/cloudinary";
+import Shop from "../models/shop.model.js";
+import uploadOnCloudinary from "../utils/cloudinary.js";
 
 export const createandEditShop=async(req,res)=>{
    try {
@@ -36,5 +36,20 @@ if(!shop){   shop=await Shop.create({
      return res.status(500).json({message:"create shop error"});
    
    }
+};
+
+export const getMyShop=async(req,res)=>{
+  try{
+    const shop=await Shop.findOne({owner:req.userId}).populate("owner items");
+    if(!shop){
+      return res.status(400).json({message:"shop not found"});
+    }
+    return res.status(200).json({shop});
+}catch(err){
+  return res.status(500).json({message:"get my shop error",err});
+  
+
+
+}
 }
 

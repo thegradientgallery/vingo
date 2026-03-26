@@ -1,7 +1,7 @@
 import {Router} from "express";
-import isAuth from "../middlewares/isAuth";
-import { addItem, editItem} from "../controllers/item.controller";
-import upload from "../middlewares/multer";
+import isAuth from "../middlewares/isAuth.js";
+import { addItem, editItem} from "../controllers/item.controller.js";
+import upload from "../middlewares/multer.js";
 
 
 const itemRouter=Router();

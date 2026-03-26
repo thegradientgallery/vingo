@@ -1,11 +1,11 @@
 import React from 'react'
+import Nav from './Nav'
 
 const OwnerDashboard = () => {
   return (
-    <div className='w-full max-w-4xl p-8 bg-white shadow-lg rounded-lg mt-4'>
-      <h3 className='text-2xl font-bold text-gray-800 mb-4'>Owner Dashboard</h3>
-      <p className='text-gray-600'>Welcome, owner! Manage your restaurant, menu, and orders here.</p>
-    </div>
+  <div className='w-full min-h-screen bg-[#fff9f6] flex flex-col items-center'>
+    <Nav/>
+  </div>
   )
 }
 

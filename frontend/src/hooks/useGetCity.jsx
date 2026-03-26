@@ -2,7 +2,7 @@ import axios from 'axios'
 import React, { useEffect } from 'react'
 
 import { useDispatch, useSelector } from 'react-redux'
-import { setCity, } from '../redux/user.Slice '
+import { setCity } from '../redux/user.Slice '
 
 
 const useGetCity = () => {
